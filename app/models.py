@@ -20,6 +20,7 @@ class Store(Base):
 class ProductListing(Base):
     __tablename__ = "product_listings"
 
+    search_text: Mapped[str] = mapped_column(String(600), default="")
     id: Mapped[int] = mapped_column(primary_key=True)
     store_id: Mapped[int] = mapped_column(ForeignKey("stores.id"), index=True)
     product_name: Mapped[str] = mapped_column(String(255), index=True)

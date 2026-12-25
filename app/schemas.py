@@ -25,10 +25,6 @@ class ListingOut(BaseModel):
     price: float
     currency: str
     url: str
-    city: str
-    article: str | None = None
-    has_store: bool
-    has_delivery: bool
 
 
 class SearchResponse(BaseModel):
